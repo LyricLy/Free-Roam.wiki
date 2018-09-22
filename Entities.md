@@ -6,19 +6,19 @@ All entities have a priority value. The entity of highest priority is what is di
 
 ### Priority 0
 [[Water]]
-[Sand]
-[Grass]
-[Dirt]
+[[Sand]]
+[[Grass]]
+[[Dirt]]
 
 ### Priority 1
-[Blood]
-[Footsteps]
+[[Blood]]
+[[Footsteps]]
 
 ### Priority 2
-[Person]
-[Rock]
-[Tree]
-[Cow]
-[Sheep]
-[Pig]
-[Horse]
+[[Person]]
+[[Rock]]
+[[Tree]]
+[[Cow]]
+[[Sheep]]
+[[Pig]]
+[[Horse]]
