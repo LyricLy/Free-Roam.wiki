@@ -1,1 +1,1 @@
-Test
+Water is a [[Ground]] entity that cannot be [[traversed|Movement]] by [[beings|Being]]. [[People|Person]] are able to use [[flasks|Flask]] to collect water for drinking. Water is found usually in [[lakes|Lake]].
