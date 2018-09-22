@@ -5,7 +5,7 @@ All entities have a priority value. The entity of highest priority is what is di
 # List of entities by priority
 
 ### Priority 0
-[Water]
+[[Water]]
 [Sand]
 [Grass]
 [Dirt]
